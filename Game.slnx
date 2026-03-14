@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Game/Game.vcxproj" Id="54aabd44-dca0-4d25-aa4d-77266135e92a" />
+  <Project Path="SDLGame/SDLGame.vcxproj" Id="f5e9d1b0-fed6-43bc-a6b9-9dc40cddc2fb" />
+</Solution>
